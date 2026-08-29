@@ -1,0 +1,56 @@
+﻿{
+  "name": "dsh-prompt-optimizer",
+  "version": "1.0.0",
+  "description": "One-click prompt enhancement and structuring plugin for DeepSeek Harness (DSH)",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "prompt-optimizer",
+    "prompt-enhancer",
+    "ai-agent",
+    "ui"
+  ],
+  "author": "lokih1028",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lokih1028/dsh-prompt-optimizer.git"
+  },
+  "homepage": "https://github.com/lokih1028/dsh-prompt-optimizer#readme",
+  "bugs": {
+    "url": "https://github.com/lokih1028/dsh-prompt-optimizer/issues"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ],
+      "platform": "web"
+    }
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "LICENSE",
+    "README.md"
+  ]
+}
