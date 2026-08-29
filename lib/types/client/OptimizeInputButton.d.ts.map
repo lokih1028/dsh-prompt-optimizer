@@ -1,0 +1,1 @@
+{"version":3,"file":"OptimizeInputButton.d.ts","sourceRoot":"","sources":["../../../src/client/OptimizeInputButton.tsx"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,YAAY,EAAE,WAAW,EAAE,MAAM,kCAAkC,CAAA;AAKjF,MAAM,MAAM,wBAAwB,GAClC,YAAY,CAAC,0BAA0B,CAAC,GACtC,WAAW,CAAC,iBAAiB,CAAC,CAAA;AAElC,wBAAgB,mBAAmB,CAAC,EAClC,OAAO,EACP,QAAQ,EACR,YAAY,EACZ,CAAC,GACF,EAAE,wBAAwB,+BA0H1B"}
